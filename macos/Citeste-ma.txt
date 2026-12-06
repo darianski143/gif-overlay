@@ -1,0 +1,46 @@
+GIF Overlay pentru macOS
+========================
+
+Merge pe Mac-uri cu Apple Silicon (M1, M2, M3, M4...) și cu procesor Intel,
+macOS 11 (Big Sur) sau mai nou. Nu trebuie instalat nimic altceva.
+
+
+Instalare
+---------
+1. Trage "GIF Overlay.app" în folderul Aplicații (Applications).
+2. Deschide-o.
+
+
+Prima deschidere
+----------------
+Aplicația nu e semnată de Apple, așa că la prima deschidere macOS spune că
+nu poate verifica dezvoltatorul. O singură dată:
+
+  1. Deschide aplicația (va fi blocată) și apasă "Gata" / "OK".
+  2. Mergi în  Setări sistem → Confidențialitate și securitate.
+  3. Jos, la mesajul despre "GIF Overlay", apasă "Deschide oricum"
+     și confirmă cu parola Mac-ului.
+
+Pe macOS mai vechi (până la Sonoma inclusiv) merge și:
+click dreapta pe aplicație → Deschide → Deschide.
+
+Variantă din Terminal (orice versiune):
+  xattr -dr com.apple.quarantine "/Applications/GIF Overlay.app"
+
+După asta, aplicația se deschide normal.
+
+
+Folosire
+--------
+- Aplicația stă în bara de meniu (sus, dreapta), nu în Dock.
+  Din iconița ei controlezi tot: fiecare GIF are submeniul lui
+  (vizibil, mărime, opacitate, oglindire, blocare, schimbă, închide).
+- Trage un GIF cu mouse-ul ca să-l muți.
+- Click dreapta (sau Control+click) pe un GIF: meniul lui.
+- Taste, cu GIF-ul selectat: + / - mărime, H / V oglindire.
+- Control+Shift+G (⌃⇧G), din orice aplicație: mod click-through
+  (GIF-urile nu mai pot fi atinse cu mouse-ul; click-urile trec prin ele).
+- "Pornește la login" din meniu: pornește singură când intri în cont.
+
+Setările se păstrează în ~/.gif_overlay_config.json
+Jurnalul de erori: ~/Library/Logs/GifOverlay.log

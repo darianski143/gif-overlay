@@ -1,0 +1,15 @@
+# medii Python și artefacte de build
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+package/
+wheels/
+windows/icon.ico
+windows/GifOverlay.spec
+macos/icon.icns
+*.zip
+*.log
+.DS_Store
